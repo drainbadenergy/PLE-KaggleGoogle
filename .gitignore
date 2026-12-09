@@ -1,0 +1,20 @@
+# Progress & personal notes
+PROGRESS*.md
+
+# Environment & secrets
+.env
+*.env
+
+# Python & uv
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node.js
+node_modules/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
